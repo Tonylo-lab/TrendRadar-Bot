@@ -468,10 +468,10 @@ custom:
     night_quiet:
       name: "夜间免打扰"
       start: "23:00"
-      end: "07:30"                 # 23:00 → 次日 07:30（跨日免打扰）
+      end: "08:00"                 # 23:00 → 次日 08:00（跨日免打扰）
       collect: true                # 夜间不推送
       analyze: false
-      push: false                  # 23:00-07:30 禁止推送
+      push: false                  # 23:00-08:00 禁止推送
 
   day_plans:
     all_day:
